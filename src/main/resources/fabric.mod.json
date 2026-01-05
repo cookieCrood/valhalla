@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "valhalla",
+  "version": "${version}",
+  "name": "valhalla",
+  "description": "Plugin for a Minehut Dungeon Server",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/valhalla/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "cookie.valhalla.client.ValhallaDataGenerator"
+    ],
+    "client": [
+      "cookie.valhalla.client.ValhallaClient"
+    ],
+    "main": [
+      "cookie.valhalla.Valhalla"
+    ]
+  },
+  "mixins": [
+    "valhalla.mixins.json",
+    {
+      "config": "valhalla.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
