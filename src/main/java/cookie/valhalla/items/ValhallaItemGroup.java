@@ -1,6 +1,7 @@
 package cookie.valhalla.items;
 
 import cookie.valhalla.Valhalla;
+import cookie.valhalla.blocks.ValhallaBlocks;
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
 import net.minecraft.item.ItemGroup;
 import net.minecraft.item.ItemStack;
@@ -23,6 +24,11 @@ public class ValhallaItemGroup {
                         .entries((context, entries) -> {
                             entries.add(ValhallaItems.RUNESTONE);
                             entries.add(ValhallaItems.MEAD);
+                            entries.add(ValhallaItems.FLASK);
+
+                            entries.add(ValhallaItems.MJOLNIR);
+
+                            entries.add(ValhallaBlocks.KETTLE.asItem());
                         })
                         .build()
         );

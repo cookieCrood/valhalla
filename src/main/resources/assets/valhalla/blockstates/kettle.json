@@ -1,0 +1,8 @@
+{
+    "variants": {
+        "facing=west": { "model": "valhalla:block/kettle" },
+        "facing=north": { "model": "valhalla:block/kettle", "y": 90 },
+        "facing=east": { "model": "valhalla:block/kettle", "y": 180 },
+        "facing=south": { "model": "valhalla:block/kettle", "y": 270 }
+    }
+}

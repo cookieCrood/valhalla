@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "valhalla:runestone",
+    "B": "minecraft:glass"
+  },
+  "pattern": [
+    " A ",
+    "B B",
+    "BBB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "valhalla:flask"
+  }
+}

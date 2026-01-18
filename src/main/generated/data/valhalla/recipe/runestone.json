@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:cobbled_deepslate",
+    "B": "minecraft:lapis_lazuli",
+    "C": "minecraft:diamond"
+  },
+  "pattern": [
+    "AAA",
+    "BCB",
+    "AAA"
+  ],
+  "result": {
+    "count": 3,
+    "id": "valhalla:runestone"
+  }
+}

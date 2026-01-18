@@ -1,0 +1,34 @@
+{
+  "criteria": {
+    "got_runestone": {
+      "conditions": {
+        "items": [
+          {
+            "items": "valhalla:runestone"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "background": "minecraft:textures/gui/advancements/backgrounds/adventure.png",
+    "description": "Obtain a Runestone",
+    "icon": {
+      "count": 1,
+      "id": "valhalla:runestone"
+    },
+    "title": "Valhalla"
+  },
+  "requirements": [
+    [
+      "got_runestone"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "valhalla:runestone"
+    ]
+  },
+  "sends_telemetry_event": true
+}

@@ -1,5 +1,10 @@
 {
     "item.valhalla.runestone": "Runestone",
     "item.valhalla.mead": "Mead",
+    "item.valhalla.flask": "Flask",
+    "item.valhalla.mjolnir": "Mjölnir",
+
+    "block.valhalla.kettle": "Kettle",
+
     "itemGroup.valhalla": "Valhalla"
 }
